@@ -1,0 +1,40 @@
+# Secrets
+config.h
+.env
+.env.*
+*.pem
+*.key
+mosquitto/passwd
+cloudflared/*.json
+
+# Manuals
+*.pdf
+
+# macOS
+.DS_Store
+
+# Editors
+.idea/
+.vscode/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Local database
+*.db
+*.sqlite
+*.sqlite3
+
+# Arduino build output
+build/
+*.bin
+*.elf
+*.hex
+*.map
+*.uf2
