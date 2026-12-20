@@ -6,6 +6,7 @@ config.h
 *.key
 mosquitto/passwd
 cloudflared/*.json
+*.crt
 
 # Manuals
 *.pdf
